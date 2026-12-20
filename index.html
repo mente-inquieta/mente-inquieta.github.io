@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brincadeiras Mente Inquieta</title>
+<meta name="claude:search" content="Página de entrada com duas brincadeiras do Mente Inquieta: um quiz engraçado de 8 perguntas sobre o nível de pensador do momento e o mini game Missão Novelo, em que tarefas cumpridas dão pontos e um novelo de lã vira cachecol. Visual de quadrinho azul e laranja com o personagem desenhado; cada brincadeira abre na mesma página. Parecido com uma página de links da bio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--blue:#1240e0;--org:#ffa31a;--ink:#14161f;--card:light-dark(#fff,#161a2b);--txt:light-dark(#14161f,#f4f5fb);--soft:light-dark(#5b6075,#b6bbd3);--line:light-dark(#14161f,#05070f);--bg:light-dark(#1240e0,#0b1b6e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%}
+body{background:var(--bg);color:var(--txt);font:17px/1.5 Nunito,system-ui,sans-serif;overflow-x:clip;background-image:radial-gradient(circle at 1px 1px,rgba(255,255,255,.13) 1.5px,transparent 0);background-size:22px 22px}
+h1,h2{font-family:"Lilita One",Impact,sans-serif;font-weight:400;line-height:1.05;margin:0}
+#home{max-width:920px;margin:0 auto;padding:clamp(20px,5vw,48px) max(16px,4vw) 40px}
+header{display:flex;gap:18px;align-items:center;color:#fff;margin-bottom:26px}
+header img{width:88px;height:88px;border-radius:50%;border:4px solid var(--line);box-shadow:4px 4px 0 var(--line);flex:none}
+header h1{font-size:clamp(32px,6vw,50px);text-shadow:3px 3px 0 var(--line)}
+header p{margin:4px 0 0;font-weight:800;color:#dfe6ff}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,3vw,26px)}
+.card{display:grid;grid-template-rows:auto 1fr;text-decoration:none;color:var(--txt);background:var(--card);border:4px solid var(--line);border-radius:22px;box-shadow:8px 8px 0 var(--line);overflow:hidden;transition:transform .12s,box-shadow .12s}
+.card:hover{transform:translate(-2px,-2px);box-shadow:10px 10px 0 var(--line)}
+.card:active{transform:translate(4px,4px);box-shadow:3px 3px 0 var(--line)}
+.card:focus-visible{outline:4px solid #ff6b8b;outline-offset:4px}
+.pic{aspect-ratio:16/10;background:#ffd38a;border-bottom:4px solid var(--line);display:grid;place-items:center;overflow:hidden}
+.pic img{width:100%;height:100%;object-fit:cover;object-position:50% 62%}
+.pic svg{width:86%;height:auto}
+.txt{padding:16px 18px 20px;display:grid;gap:8px;align-content:start}
+.txt h2{font-size:clamp(26px,3.6vw,34px);color:light-dark(var(--blue),#8fb0ff)}
+.txt p{margin:0}
+.go{justify-self:start;margin-top:6px;font-weight:800;background:var(--org);color:var(--ink);border:3px solid var(--line);border-radius:14px;padding:9px 16px;box-shadow:3px 3px 0 var(--line)}
+.note{color:#e6ebff;font-size:15px;text-align:center;margin:26px auto 0;max-width:620px}
+.note a{color:#fff;font-weight:800}
+#view{position:fixed;inset:0;display:grid;grid-template-rows:auto 1fr;background:var(--bg)}
+.bar{display:flex;align-items:center;gap:12px;padding:10px max(12px,2vw);background:var(--ink);color:#fff;border-bottom:4px solid #000}
+.bar a{font-weight:800;color:var(--ink);background:var(--org);border:3px solid #000;border-radius:12px;padding:6px 14px;min-height:44px;display:inline-flex;align-items:center;text-decoration:none}
+.bar a:focus-visible{outline:4px solid #ff6b8b;outline-offset:2px}
+.bar strong{font-family:"Lilita One",sans-serif;font-weight:400;font-size:22px}
+iframe{width:100%;height:100%;border:0;display:block;background:var(--bg)}
+[hidden]{display:none!important}
+@media(max-width:640px){.cards{grid-template-columns:minmax(0,1fr)}header img{width:68px;height:68px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main id="home">
+  <header>
+    <img src="quiz-pensador/img/avatar.jpg" alt="Wendel desenhado, do Mente Inquieta">
+    <div>
+      <h1>Brincadeiras do Mente Inquieta</h1>
+      <p>Escolha uma. Ou as duas. A gente sabe como é.</p>
+    </div>
+  </header>
+  <div class="cards">
+    <a class="card" href="#quiz">
+      <div class="pic"><img src="quiz-pensador/img/n3.jpg" alt="O personagem acordado na cama às 3 da manhã, assustado com o relógio"></div>
+      <div class="txt">
+        <h2>Qual é o seu nível de pensador agora?</h2>
+        <p>Quiz de brincadeira: 8 perguntas, 1 minuto. De Tela de Descanso a Hiperfoco Lendário.</p>
+        <span class="go">Fazer o quiz</span>
+      </div>
+    </a>
+    <a class="card" href="#jogo">
+      <div class="pic">
+        <svg viewBox="0 0 320 200" aria-hidden="true">
+          <rect y="150" width="320" height="50" fill="#1240e0"/>
+          <ellipse cx="92" cy="160" rx="58" ry="10" fill="#000" opacity=".2"/>
+          <path d="M140 72h150v56H140z" fill="#ff6b8b"/><path d="M140 72h50v56h-50z" fill="#ffa31a"/><path d="M240 72h50v56h-50z" fill="#1240e0"/>
+          <path d="M140 72h150M140 128h150M290 72v56" stroke="#14161f" stroke-width="3.5" fill="none"/>
+          <circle cx="92" cy="104" r="56" fill="#ffa31a"/><circle cx="118" cy="128" r="56" fill="#e07d00" opacity=".5" clip-path="circle(56px at 92px 104px)"/>
+          <circle cx="92" cy="104" r="56" fill="none" stroke="#14161f" stroke-width="4"/>
+          <path d="M70 98q8-12 16 0M98 98q8-12 16 0" stroke="#14161f" stroke-width="4" fill="none" stroke-linecap="round"/>
+          <path d="M80 114q12 14 24 0z" fill="#14161f"/>
+          <path d="M140 72q-14-26-22-18" stroke="#e07d00" stroke-width="5" fill="none" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <div class="txt">
+        <h2>Missão Novelo</h2>
+        <p>Mini game de tarefas: cada missão cumprida dá pontos e o novelo embolado vira cachecol.</p>
+        <span class="go">Jogar</span>
+      </div>
+    </a>
+  </div>
+  <p class="note">É tudo brincadeira: não mede nada e não é teste de TDAH. Feito pelo Mente Inquieta · <a href="https://www.youtube.com/@menteinquietude">YouTube</a> · <a href="https://www.instagram.com/menteinnquietaa/">Instagram</a></p>
+</main>
+
+<section id="view" hidden>
+  <div class="bar"><a href="#inicio">Voltar</a><strong id="vt"></strong></div>
+  <iframe id="fr" title="Brincadeira do Mente Inquieta"></iframe>
+</section>
+
+<script>
+{
+const R={quiz:["quiz-pensador/index.html","Quiz do nível de pensador"],jogo:["missao-novelo/index.html","Missão Novelo"]};
+const fr=document.getElementById("fr");
+function route(){
+  const k=location.hash.slice(1),r=R[k];
+  document.getElementById("home").hidden=!!r;
+  document.getElementById("view").hidden=!r;
+  if(r){document.getElementById("vt").textContent=r[1];if(fr.getAttribute("src")!==r[0])fr.setAttribute("src",r[0]);document.title=r[1]}
+  else{document.title="Brincadeiras Mente Inquieta"}
+}
+addEventListener("hashchange",route);route();
+}
+</script>
+</body>
+</html>
